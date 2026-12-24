@@ -1,6 +1,6 @@
-RH294V9K Practise Qns Creation
+# RH294V9K Practise Qns Creation
 
-Open workstation terminal & switch to user root then run the following commands,
+# Open workstation terminal & switch to user root then run the following commands,
 # su - root
 # password: redhat
 # git clone https://github.com/Prithivrajgankai/RH294V9K.git
