@@ -1,6 +1,6 @@
-RH294V9K Practise Qns Creation
+# RH294V9K Practise Qns Creation
 
-Open workstation terminal & switch to user root then run the following commands,
+# Open workstation terminal & switch to user root then run the following commands,
 # su - root
 # password: redhat
 # git clone https://github.com/Prithivrajgankai/RH294V9K.git
@@ -9,4 +9,6 @@ Open workstation terminal & switch to user root then run the following commands,
 
 # Now open firefox and type "http://localhost/Rhce/"
 
-That's IT!
+# That's IT!
+
+# (Note: This branch is for RHEL Version-9. For RHEL Version-10, please switch to main Git Branch)
