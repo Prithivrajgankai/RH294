@@ -9,4 +9,6 @@
 
 # Now open firefox and type "http://localhost/Rhce/"
 
-That's IT!
+# That's IT!
+
+# (Note: This branch is for RHEL Version-10. For RHEL Version-9, please switch to V9K Git Branch)
