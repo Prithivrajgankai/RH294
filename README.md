@@ -3,8 +3,8 @@
 # Open workstation terminal & switch to user root then run the following commands,
 # su - root
 # password: redhat
-# git clone https://github.com/Prithivrajgankai/RH294V9K.git
-# cd RH294V9K
+# git clone https://github.com/Prithivrajgankai/RH294.git
+# cd RH294
 # sh exam-init.sh
 
 # Now open firefox and type "http://localhost/Rhce/"
